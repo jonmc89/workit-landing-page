@@ -1,0 +1,68 @@
+/* || Global Styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Colous */
+  --green: #44ffa1;
+  --purple-900: #24053e;
+  --purple-500: #584d62;
+  --purple-100: #fcf8ff;
+  --white: #fff;
+
+  /* Text Presets */
+  --pr-1-semi-fs: 5rem;
+  --pr-1-semi-fw: 600;
+  --pr-2-semi-fs: 3.5rem;
+  --pr-2-semi-lh: 150%;
+  --pr-2-semi-fw: 600;
+  --pr-3-semi-fs: 2rem;
+  --pr-3-semi-lh: 120%;
+  --pr-3-semi-fw: 600;
+  --pr-4-reg-fs: 1.125rem;
+  --pr-4-reg-fw: 400;
+  --pr-4-reg-lh: 180%;
+  --pr-4-reg-fs: 1.125rem;
+  --pr-4-reg-fw: 700;
+  --pr-4-reg-lh: 150%;
+}
+
+/* Fonts */
+
+/* fraunces-regular - latin */
+@font-face {
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/fraunces-v38-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  font-family: 'Fraunces';
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+}
+/* fraunces-600 - latin */
+@font-face {
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/fraunces-v38-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  font-family: 'Fraunces';
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+}
+
+/* manrope-regular - latin */
+@font-face {
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/manrope-v20-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  font-family: 'Manrope';
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+}
+/* manrope-700 - latin */
+@font-face {
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/manrope-v20-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  font-family: 'Manrope';
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+}
