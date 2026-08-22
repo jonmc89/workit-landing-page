@@ -66,3 +66,53 @@
   font-family: 'Manrope';
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
 }
+
+/* || Main Styles */
+
+body {
+  background-color: var(--white);
+}
+
+/* Header */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--purple-900);
+  padding: 2rem 1.25rem 0 1.25rem;
+
+  a {
+    cursor: pointer;
+    color: var(--white);
+    text-decoration: none;
+  }
+
+  .apply-header-link {
+    transition: color 0.2s ease-in-out;
+    border-bottom: 0.1875rem solid var(--green);
+    font-weight: var(--pr-4-reg-fw);
+    font-size: var(--pr-4-reg-fs);
+    line-height: var(--pr-4-reg-lh);
+    font-family: 'Manrope', Arial, Helvetica, sans-serif;
+  }
+
+  .apply-header-link:hover {
+    color: var(--green);
+  }
+}
+
+/* || Media Queries */
+
+/* Tablet */
+@media screen and (min-width: 51.25rem) {
+  header {
+    padding: 2rem 2.75rem 0 2.75rem;
+  }
+}
+
+/* Desktop */
+@media screen and (min-width: 51.25rem) {
+  header {
+    padding: 3.5rem 5rem 0 5rem;
+  }
+}
