@@ -155,6 +155,7 @@ header {
     bottom: -9rem;
     left: 50%;
     transform: translateX(-50%);
+    z-index: 99;
     width: 20rem;
     height: auto;
   }
@@ -179,11 +180,66 @@ header {
 }
 
 .hero-curved-bottom {
+  position: absolute;
   border-bottom-right-radius: 80%;
   border-bottom-left-radius: 80%;
   background-color: var(--purple-900);
   padding: 2rem;
   width: 100%;
+}
+
+/* Features Section */
+
+.features-section {
+  display: flex;
+  top: -2rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  background-color: var(--purple-100);
+  padding-top: 12rem;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 2rem;
+  color: var(--purple-900);
+  text-align: center;
+
+  .feature-num {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-block-end: 1.5rem;
+    border: 0.05rem solid var(--purple-900);
+    border-radius: 50%;
+    padding: 1rem;
+    width: 3rem;
+    height: 3rem;
+    color: var(--purple-900);
+    font-weight: var(--pr-5-reg-fw);
+    font-size: var(--pr-5-reg-fs);
+    line-height: var(--pr-5-reg-lh);
+    font-family: 'Fraunces', Arial, Helvetica, sans-serif;
+  }
+  h2 {
+    margin-block-end: 1rem;
+    font-weight: var(--pr-3-semi-fw);
+    font-size: 1.5rem;
+    line-height: var(--pr-3-semi-lh);
+    font-family: 'Fraunces', Arial, Helvetica, sans-serif;
+  }
+
+  p {
+    width: 32ch;
+    font-weight: var(--pr-4-reg-fw);
+    font-size: var(--pr-4-reg-fs);
+    line-height: var(--pr-4-reg-lh);
+    font-family: 'Manrope', Arial, Helvetica, sans-serif;
+  }
 }
 
 /* || Media Queries */
