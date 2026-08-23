@@ -61,7 +61,8 @@ p {
 
 h1,
 .num,
-h2 {
+h2,
+h3 {
   font-family: 'Fraunces', Arial, Helvetica, sans-serif;
 }
 
@@ -244,6 +245,62 @@ article {
   background-color: var(--purple-100);
   padding: 2rem;
   width: 100%;
+}
+
+/* Founder Section */
+
+.founder-section {
+  padding: 20rem 1.25rem 4rem 1.25rem;
+}
+
+.founder-article {
+  position: relative;
+  img {
+    position: absolute;
+    top: -15rem;
+    width: 17.5rem;
+    height: auto;
+  }
+}
+
+.founder-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  z-index: 99;
+  background-color: var(--purple-900);
+  padding: 2rem 1rem;
+  width: 20.9375rem;
+  color: var(--white);
+
+  h3 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+  }
+
+  p {
+    width: 25ch;
+    font-size: clamp(1rem, 5vw, 1.125rem);
+  }
+}
+
+.apply-founder-link {
+  transition:
+    background-color 0.2s ease-in-out,
+    color 0.2s ease-in-out;
+  border: 0.1rem solid var(--green);
+  background-color: var(--green);
+  padding: 0.75rem 1.5rem;
+  width: 11.9375rem;
+  color: var(--purple-900);
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.apply-founder-link:hover {
+  background-color: var(--purple-900);
+  color: var(--green);
 }
 
 /* || Media Queries */
