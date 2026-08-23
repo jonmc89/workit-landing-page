@@ -13,22 +13,6 @@
   --purple-500: #584d62;
   --purple-100: #fcf8ff;
   --white: #fff;
-
-  /* Text Presets */
-  --pr-1-semi-fs: 5rem;
-  --pr-1-semi-fw: 600;
-  --pr-2-semi-fs: 3.5rem;
-  --pr-2-semi-lh: 150%;
-  --pr-2-semi-fw: 600;
-  --pr-3-semi-fs: 2rem;
-  --pr-3-semi-lh: 120%;
-  --pr-3-semi-fw: 600;
-  --pr-4-reg-fs: 1.125rem;
-  --pr-4-reg-fw: 400;
-  --pr-4-reg-lh: 180%;
-  --pr-5-reg-fs: 1.125rem;
-  --pr-5-reg-fw: 700;
-  --pr-5-reg-lh: 150%;
 }
 
 /* Fonts */
@@ -67,6 +51,20 @@
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
 }
 
+/* || Typography */
+
+.apply-header-link,
+a,
+p {
+  font-family: 'Manrope', Arial, Helvetica, sans-serif;
+}
+
+h1,
+.num,
+h2 {
+  font-family: 'Fraunces', Arial, Helvetica, sans-serif;
+}
+
 /* || Main Styles */
 
 html,
@@ -95,10 +93,8 @@ header {
   .apply-header-link {
     transition: color 0.2s ease-in-out;
     border-bottom: 0.1875rem solid var(--green);
-    font-weight: var(--pr-4-reg-fw);
-    font-size: var(--pr-4-reg-fs);
-    line-height: var(--pr-4-reg-lh);
-    font-family: 'Manrope', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 1.125rem;
   }
 
   .apply-header-link:hover {
@@ -119,10 +115,8 @@ header {
   h1 {
     width: 12ch;
     color: var(--white);
-    font-weight: var(--pr-2-semi-fw);
-    font-size: clamp(var(--pr-3-semi-fs), 5vw, var(--pr-1-semi-fs));
-    line-height: var(--pr-3-semi-lh);
-    font-family: 'Fraunces', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: clamp(3rem, 5vw, 5rem);
     text-align: center;
   }
 
@@ -138,10 +132,8 @@ header {
     background-color: var(--green);
     padding: 0.75rem 2rem;
     color: var(--purple-900);
-    font-weight: var(--pr-4-reg-fw);
-    font-size: var(--pr-4-reg-fs);
-    line-height: var(--pr-4-reg-lh);
-    font-family: 'Manrope', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
     text-decoration: none;
   }
 
@@ -152,7 +144,7 @@ header {
 
   .hero-img {
     position: absolute;
-    bottom: -9rem;
+    bottom: -8rem;
     left: 50%;
     transform: translateX(-50%);
     z-index: 99;
@@ -181,6 +173,8 @@ header {
 
 .hero-curved-bottom {
   position: absolute;
+  bottom: 0;
+  z-index: 98;
   border-bottom-right-radius: 80%;
   border-bottom-left-radius: 80%;
   background-color: var(--purple-900);
@@ -192,6 +186,7 @@ header {
 
 .features-section {
   display: flex;
+  position: relative;
   top: -2rem;
   flex-direction: column;
   justify-content: center;
@@ -219,27 +214,36 @@ article {
     padding: 1rem;
     width: 3rem;
     height: 3rem;
-    color: var(--purple-900);
-    font-weight: var(--pr-5-reg-fw);
-    font-size: var(--pr-5-reg-fs);
-    line-height: var(--pr-5-reg-lh);
-    font-family: 'Fraunces', Arial, Helvetica, sans-serif;
   }
   h2 {
     margin-block-end: 1rem;
-    font-weight: var(--pr-3-semi-fw);
-    font-size: 1.5rem;
-    line-height: var(--pr-3-semi-lh);
-    font-family: 'Fraunces', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    line-height: 120%;
   }
 
   p {
     width: 32ch;
-    font-weight: var(--pr-4-reg-fw);
-    font-size: var(--pr-4-reg-fs);
-    line-height: var(--pr-4-reg-lh);
-    font-family: 'Manrope', Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: clamp(1rem, 5vw, 1.125rem);
+    line-height: 180%;
   }
+
+  .num {
+    color: var(--purple-900);
+    font-weight: 600;
+    font-size: 1.25rem;
+  }
+}
+
+.feature-curved-bottom {
+  position: absolute;
+  bottom: -2rem;
+  border-bottom-right-radius: 80%;
+  border-bottom-left-radius: 80%;
+  background-color: var(--purple-100);
+  padding: 2rem;
+  width: 100%;
 }
 
 /* || Media Queries */
