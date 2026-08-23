@@ -51,6 +51,15 @@
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
 }
 
+/* abril-fatface-regular - latin */
+@font-face {
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/abril-fatface-v25-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  font-family: 'Abril Fatface';
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+}
+
 /* || Typography */
 
 .apply-header-link,
@@ -63,7 +72,7 @@ h1,
 .num,
 h2,
 h3 {
-  font-family: 'Fraunces', Arial, Helvetica, sans-serif;
+  font-family: 'Abril Fatface', Arial, Helvetica, sans-serif;
 }
 
 /* || Main Styles */
