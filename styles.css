@@ -250,7 +250,7 @@ article {
 /* Founder Section */
 
 .founder-section {
-  padding: 20rem 1.25rem 4rem 1.25rem;
+  padding: 20rem 1.25rem 2rem 1.25rem;
 }
 
 .founder-article {
@@ -301,6 +301,22 @@ article {
 .apply-founder-link:hover {
   background-color: var(--purple-900);
   color: var(--green);
+}
+
+/* Footer */
+
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3.5rem;
+  padding: 5rem;
+}
+
+.social-container {
+  display: flex;
+  gap: 1.75rem;
 }
 
 /* || Media Queries */
