@@ -444,8 +444,11 @@ footer {
   }
 
   .founder-section {
-    padding: 20rem 4rem 2rem 4rem;
-
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-inline: auto;
+    padding: 20rem 20rem 2rem 20rem;
     img {
       top: -11rem;
       left: -24rem;
