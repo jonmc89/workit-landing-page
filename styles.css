@@ -72,7 +72,7 @@ h1,
 .num,
 h2,
 h3 {
-  font-family: 'Abril Fatface', Arial, Helvetica, sans-serif;
+  font-family: 'Fraunces', Arial, Helvetica, sans-serif;
 }
 
 /* || Main Styles */
@@ -264,7 +264,7 @@ article {
 
 .founder-article {
   position: relative;
-  img {
+  > img {
     position: absolute;
     top: -15rem;
     width: 17.5rem;
@@ -274,6 +274,7 @@ article {
 
 .founder-text {
   display: flex;
+  position: relative;
   flex-direction: column;
   align-items: center;
   gap: 2rem;
@@ -353,6 +354,52 @@ footer {
       display: block;
     }
   }
+
+  .features-section {
+    padding-top: 20rem;
+
+    article {
+      flex-direction: row;
+      gap: 3.5rem;
+      text-align: left;
+    }
+  }
+
+  .feature-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+
+    p {
+      width: 50ch;
+    }
+  }
+
+  .feature-curved-bottom {
+    bottom: -5rem;
+    height: 5rem;
+  }
+
+  .founder-section {
+    display: flex;
+    justify-content: flex-end;
+
+    img {
+      top: -11rem;
+      left: -10rem;
+    }
+  }
+
+  .founder-text {
+    align-items: flex-start;
+    padding: 2rem;
+    width: 31.5rem;
+    text-align: left;
+
+    p {
+      width: 40ch;
+    }
+  }
 }
 
 /* Desktop */
@@ -379,5 +426,40 @@ footer {
       top: 15.6875rem;
       right: -2rem;
     }
+  }
+
+  .features-section {
+    flex-direction: row;
+
+    article {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+
+  .feature-text-wrapper {
+    p {
+      width: 30ch;
+    }
+  }
+
+  .founder-section {
+    padding: 20rem 4rem 2rem 4rem;
+
+    img {
+      top: -11rem;
+      left: -24rem;
+    }
+  }
+
+  .founder-article {
+    img {
+      width: 29.8125rem;
+      height: auto;
+    }
+  }
+
+  .founder-text {
+    width: 45.625rem;
   }
 }
